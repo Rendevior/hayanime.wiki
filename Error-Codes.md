@@ -68,3 +68,13 @@ Error Code  | Description
 #4f  |  Invalid Argument
 
 </div>
+
+## Permission Errors
+
+<div align="center">
+
+Error Code  | Description
+------------- | -------------
+#1e  |  Permission Denied (Requires Root)
+
+</div>
