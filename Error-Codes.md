@@ -12,7 +12,7 @@ Error Code  | Description | Troubleshoot
 ------------- | ------------- | -------------
 #1a  | The input is Empty. | You Probably Missed something
 #2a  | The input have Punctuations or Unidentified Strings. | Don't Put all of these in the Input<br> **!@#\$%^\&*()_€£¥₩÷×~`¡¿<>%+{}**
-#3a  | The input is Not a Number. | It's obvious right? **Don't put Numbers**
+#3a  | The input is Not a Number. | It's obvious right? **Don't put Non-Numbers** or this error will appear.
 #4a  | The input is Out of Bounds between the Range. | Putting Non Existence Episode equals Error
 
 </div>
